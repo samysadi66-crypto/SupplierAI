@@ -1,0 +1,10 @@
+.venv/
+.python-runtime/
+.uv-cache/
+__pycache__/
+*.pyc
+*.db
+*.db-*
+.env
+tmp*/
+.streamlit/secrets.toml
